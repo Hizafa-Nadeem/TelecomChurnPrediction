@@ -92,7 +92,7 @@ curl -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" -
 | `tests/` | 78 tests (unit, model checks, API, and a Locust load test in `tests/load/`) |
 | `configs/` | All parameters (`params.yaml`) |
 | `reports/` | Results of each stage: EDA, baselines, tuning, calibration, final evaluation, explainability, load test |
-| `docs/` | Project spec, development strategy, data contract, serving guide |
+| `docs/` | [`strategy.md`](docs/strategy.md) (the as-built modelling strategy and decision log), project spec, development strategy (the original plan), data contract, serving guide |
 | `Dockerfile` | Slim non-root API image (`mlflow-skinny`, no training libraries) |
 
 ## Engineering practices
